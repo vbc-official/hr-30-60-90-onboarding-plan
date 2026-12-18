@@ -1,0 +1,17 @@
+{
+  "name": "hr-30-60-90-onboarding-plan",
+  "displayName": "Thiết kế lộ trình hội nhập nhân sự mới 30-60-90 ngày",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-30-60-90-onboarding-plan",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế lộ trình hội nhập nhân sự mới 30-60-90 ngày - Xây dựng kế hoạch hội nhập toàn diện 30-60-90 ngày (Onboarding Plan) giúp nhân sự mới nắm bắt văn hóa | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-30-60-90-onboarding-plan cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-30-60-90-onboarding-plan"
+  ]
+}
